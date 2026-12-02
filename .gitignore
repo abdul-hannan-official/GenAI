@@ -1,0 +1,34 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Vercel local link metadata
+.vercel/
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# User-generated images (keep folder marker)
+generated_images/*
+!generated_images/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

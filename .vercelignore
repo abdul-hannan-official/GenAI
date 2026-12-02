@@ -1,0 +1,11 @@
+.venv
+.env
+.env.example
+__pycache__
+*.pyc
+.pytest_cache
+generative_ai_studio.db
+generated_images
+tests
+pytest.ini
+.git
